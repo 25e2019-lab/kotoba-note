@@ -1,0 +1,47 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    padding: 20px;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+div {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    margin-top: 10px;
+}
+
+#total {
+    color: blue;
+    font-size: 24px;
+    font-weight: bold;
+}
